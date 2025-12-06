@@ -11,6 +11,8 @@
 
 - 👨‍💻 All of my projects are available at [https://my-portfolio-flax-two-69.vercel.app/](https://my-portfolio-flax-two-69.vercel.app/)
 
+- 🤝 My portfolio [Portfolio](https://my-portfolio-flax-two-69.vercel.app/)
+
 - 💬 Ask me about **MERN ,DSA , PYHTON ,JAVA ,POSTGRES, MONGODB, TYPESCRIPT,**
 
 - 📫 How to reach me **codewithpunith@gmail.com**
